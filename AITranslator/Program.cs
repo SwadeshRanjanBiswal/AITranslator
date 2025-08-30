@@ -31,7 +31,7 @@ class Program
             article.Sector = GetSector.ClassifySector(article.Title);
             article.Summary = await SummarizeText(article.Content);
             //article.Summary = article.Content;
-            article.Importance = await GoogleAITextGenerator.AnalyzeHashtagsWithGeminiAI(article.Summary,trendTitles);           
+            article.Importance = await GoogleAITextGenerator.AnalyzeHashtagsWithGeminiAI(article.Summary,trendTitles);
         }
 
         DatabaseCode.InsertArticlesIntoDatabase(articles);
@@ -76,7 +76,7 @@ class Program
                             DateTime publicationDate = DateTime.Now;
                             link = (link != "#" && !isURL(link)) ? hosturlUrl + link : link;
                             // Fetch the full article content
-                            if (!(link.Contains("javascript:;") || link == "#"))
+                            if (!(link.Contains("javascript:;") && !(link.Contains("#"))))
                             {
                                 string content = await FetchArticleContent(link);
                                 if (!string.IsNullOrEmpty(content))
