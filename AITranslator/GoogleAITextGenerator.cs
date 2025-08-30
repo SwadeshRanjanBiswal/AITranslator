@@ -15,7 +15,7 @@ namespace ConsoleApp2
 {
     public static class GoogleAITextGenerator
     {
-        private static  string _apiKey = "AIzaSyAcd5SHbUCPAnrHhWdzQhgRC7Ucr-DGu0A";
+        private static string _apiKey = "AIzaSyAcd5SHbUCPAnrHhWdzQhgRC7Ucr-DGu0A";
         private static readonly string _baseUrl = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"; // Or other model
 
         public static async Task<string> CreateContentWithGeminiAI(string prompt)
@@ -88,10 +88,10 @@ namespace ConsoleApp2
             List<string> trendHashtags = trendingHashTags;
 
             var prompt = new StringBuilder();
-            prompt.AppendLine("Analyze the following hashtags from the generated content and compare them with trending hashtags.");
+            prompt.AppendLine("Analyze detail of the news and the following hashtags with more accuracy from the generated content and compare them with trending hashtags and news more significantly and relevantly .");
             prompt.AppendLine("Generated Content Hashtags: " + string.Join(", ", outputHashtags));
             prompt.AppendLine("Trending Hashtags: " + string.Join(", ", trendHashtags));
-            prompt.AppendLine("Which generated hashtags are trending? Which are not? Provide a brief analysis.");
+            prompt.AppendLine("Which generated hashtags are trending? Which are not? Provide a brief analysis with acuuracy and compare with recent Indian share market news and its impact on Indian share market.");
             prompt.AppendLine("Return Important id the analysis matches with the hashtags otherwise return Non Important");
 
             // Await the async call
