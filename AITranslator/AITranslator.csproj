@@ -284,6 +284,7 @@
     <Compile Include="DataFetchProcess\Equitymaster\Equitymaster.cs" />
     <Compile Include="DataFetchProcess\LiveMint\LiveMint.cs" />
     <Compile Include="DataFetchProcess\LiveMint\LiveMintModel.cs" />
+    <Compile Include="DataFetchProcess\NDTV Profit\NDTVProfit.cs" />
     <Compile Include="GoogleAITextGenerator.cs" />
     <Compile Include="GoogleTrendsFetcher.cs" />
     <Compile Include="GoogleTrendsScraper.cs" />
