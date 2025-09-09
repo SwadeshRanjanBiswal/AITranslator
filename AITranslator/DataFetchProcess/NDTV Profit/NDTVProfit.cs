@@ -1,4 +1,5 @@
 ﻿using ConsoleApp2.DataFetchProcess.NDTV_Profit;
+using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -1114,7 +1115,6 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public ResearchReportSection researchReportSection { get; set; }
         public List<SocialLink> social_links { get; set; }
         public List<string> trading_holidays { get; set; }
-        public SpecialTradingDays special_trading_days { get; set; }
         public RssFeed rss_feed { get; set; }
         public SubscriptionOffer subscription_offer { get; set; }
         public List<MainMenuList> main_menu_list { get; set; }
@@ -1377,7 +1377,6 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public GmailDiscoveryCampaign gmail_discovery_campaign { get; set; }
         public BridgeKeeper bridge_keeper { get; set; }
         public Utm20007 utm_20007 { get; set; }
-        public 30DayFreeTrialPlan _30_day_free_trial_plan { get; set; }
         public EspConfig esp_config { get; set; }
         public BuyCrypto buy_crypto { get; set; }
         public Sso sso { get; set; }
@@ -1814,7 +1813,6 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public int storyLimit { get; set; }
         public bool enabled { get; set; }
         public string imageOptParam { get; set; }
-        public Sections sections { get; set; }
     }
 
     public class MybqEditinfo
@@ -2238,7 +2236,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public bool block_bots { get; set; }
     }
 
-    public class NDTVProfit
+    public class NDTVProfitModel
     {
         public string currentHostUrl { get; set; }
         public string primaryHostUrl { get; set; }
@@ -2585,12 +2583,6 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string name { get; set; }
         public string url { get; set; }
         public string icon { get; set; }
-    }
-
-    public class SpecialTradingDays
-    {
-        [JsonProperty("2025-10-21")]
-        public _20251021 _20251021 { get; set; }
     }
 
     public class SpFwAboveEditorsPick

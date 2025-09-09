@@ -11,6 +11,7 @@ using System.IO;
 using ConsoleApp2.Common.Model;
 using ConsoleApp2.Common;
 using System.Linq;
+using ConsoleApp2.DataFetchProcess.NDTV_Profit;
 
 
 class Program
@@ -18,6 +19,7 @@ class Program
     static string hosturlUrl = "https://www.moneycontrol.com/";
     static async Task Main(string[] args)
     {
+        var ndtvProfit = await NDTVProfitDataFetcher.NDTVProfit_FetchStoryUrlAsync();
         var liveMintArticles = await LiveMintNewsFetcher.FetchNews();
         await GoogleTrendsScraper.FetchTrendsColumnDataAsync("https://trends.google.com/trending?geo=IN&hours=48&category=10","LawGovernmentTrends.json");
         await GoogleTrendsScraper.FetchTrendsColumnDataAsync("https://trends.google.com/trending?geo=IN&hours=48&category=3", "Business.json");
