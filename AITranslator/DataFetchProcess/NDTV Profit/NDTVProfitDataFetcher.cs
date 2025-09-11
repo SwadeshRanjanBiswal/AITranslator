@@ -6,6 +6,7 @@ using System.Linq;
 using System.Net.Http;
 using System.Text;
 using System.Threading.Tasks;
+using Newtonsoft.Json.Linq;
 
 namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 {
@@ -17,50 +18,74 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
             using (var httpClient = new HttpClient())
             {
                 var json = await httpClient.GetStringAsync(apiUrl);
-                var model = JsonConvert.DeserializeObject<NDTVProfitModel>(json);
+                var jObject = JObject.Parse(json);
+
+                // Example: Check if the expected path exists and is not null
+                var widthToken = jObject.SelectToken("config.publisher.story-sponsor-logo.mobile.width");
+                if (widthToken == null || widthToken.Type == JTokenType.Null)
+                {
+                    // Handle missing or null value
+                    // e.g., log, throw, or set a default
+                }
+
+                // Deserialize the JSON into a model object
+                var model = jObject.ToObject<NDTVProfitModel>();
 
                 // Access the story object
                 Story story = null;
                 string slug = null;
 
                 // The story object is typically found at model.config.features.story
-                if (model?.config?.features?.story != null)
+                if (model?.data?.collection?.items != null)
                 {
-                    story = model.config.features.story;
-                    slug = story.slug;
+                    List<Item> slugs = model?.data?.collection?.items;
+                    foreach(Item item in slugs)
+                    {
+                        slug = item.slug;
+                        if (!string.IsNullOrEmpty(slug))
+                        {
+                            string storyUrl = $"https://www.ndtvprofit.com/{slug}";
+                            var resposne = await FetchStoryContentAsync(storyUrl);
+                            if(resposne != null)
+                                return resposne;
+                        }
+                    }
                 }
 
                 // Construct the story URL (assuming NDTV uses /story/{slug})
-                if (!string.IsNullOrEmpty(slug))
-                {
-                    string storyUrl = $"https://www.ndtvprofit.com/{slug}";
-                    await FetchStoryContentAsync(storyUrl);
-                    return storyUrl;
-                }
+                
             }
             return null;
         }
+
         private static async Task<string> FetchStoryContentAsync(string storyUrl)
         {
             if (string.IsNullOrEmpty(storyUrl))
                 return null;
-
-            using (var httpClient = new HttpClient())
+            try
             {
-                var html = await httpClient.GetStringAsync(storyUrl);
-
-                var htmlDoc = new HtmlDocument();
-                htmlDoc.LoadHtml(html);
-
-                // Find the first element with class "story-page container"
-                var node = htmlDoc.DocumentNode
-                    .SelectSingleNode("//*[contains(@class, 'story-page container')]");
-
-                if (node != null)
+                using (var httpClient = new HttpClient())
                 {
-                    // Return the inner HTML or text as needed
-                    return node.InnerHtml;
+                    var html = await httpClient.GetStringAsync(storyUrl);
+
+                    var htmlDoc = new HtmlDocument();
+                    htmlDoc.LoadHtml(html);
+
+                    // Find the first element with class "story-page container"
+                    var node = htmlDoc.DocumentNode
+                        .SelectSingleNode("//*[contains(@class, 'story-page container')]");
+
+                    if (node != null)
+                    {
+                        // Return the inner HTML or text as needed
+                        return node.InnerHtml;
+                    }
                 }
+            }
+            catch(Exception ex)
+            {
+                // Handle exceptions (e.g., log the error)
+                Console.WriteLine($"Error fetching story content: {ex.Message}");
             }
             return null;
         }

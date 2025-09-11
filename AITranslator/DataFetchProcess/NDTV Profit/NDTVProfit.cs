@@ -18,67 +18,67 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class AboveArticleHeadline
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AboveHeroImage
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AboveKeyHighlights
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class AboveLiveBlogHeadline
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AboveMarketsResearchReportsCollectionDT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AboveMarketsResearchReportsCollectionMobile
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AboveMustWatchVideoWidgetMobile
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AbovePopular
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class AboveStateOfEconomyMob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AboveTopNews
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Accesstype
     {
         public string accountId { get; set; }
-        public int integrationId { get; set; }
+        public int? integrationId { get; set; }
         public string host { get; set; }
 
         [JsonProperty("auth-key")]
@@ -96,57 +96,57 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class AdUnit1
     {
         public string name { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
     }
 
     public class AdUnit2
     {
         public string name { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
     }
 
     public class AdUnit3
     {
         public string name { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
     }
 
     public class AdUnit4
     {
         public string name { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
     }
 
     public class AdUnit5
     {
         public string name { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
     }
 
     public class AdUnit6
     {
         public string name { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
     }
 
     public class AdUnit7
     {
         public string name { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
     }
 
     public class AdUnit8
     {
         public string name { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
     }
 
     public class AffiliateTrackingpixel
@@ -157,8 +157,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class After1cardAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -167,8 +167,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class After1cardLbAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -177,8 +177,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class After2cardAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -187,8 +187,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class After2cardLbAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -197,8 +197,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class After3cardAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -207,8 +207,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class After3cardLbAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -218,37 +218,37 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class AfterArticleMobilePara1
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AfterArticleMobilePara2
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AfterArticleMobilePara3
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AfterArticlePara1
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AfterArticlePara2
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AfterArticlePara3
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class AiSummary
@@ -263,12 +263,12 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public bool enabled { get; set; }
 
         [JsonProperty("section-id")]
-        public int sectionid { get; set; }
+        public int? sectionid { get; set; }
 
         [JsonProperty("collection-slug")]
         public string collectionslug { get; set; }
-        public int queryLimit { get; set; }
-        public int storyLimit { get; set; }
+        public int? queryLimit { get; set; }
+        public int? storyLimit { get; set; }
         public bool matchURLParam { get; set; }
         public string imageOptParam { get; set; }
         public List<string> excludeSections { get; set; }
@@ -289,8 +289,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class AmpBudgetStripAd1
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -299,8 +299,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class AmpBudgetStripAd2
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -309,8 +309,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class AmpBudgetStripAd3
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -319,8 +319,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class AmpBudgetStripAd4
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -329,8 +329,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class AmpBudgetStripAd5
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -339,8 +339,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class AmpBudgetStripAd6
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -371,7 +371,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         [JsonProperty("avatar-url")]
         public string avatarurl { get; set; }
         public string bio { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("avatar-s3-key")]
         public string avatars3key { get; set; }
@@ -384,7 +384,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class AutorefreshHome
     {
         public bool enabled { get; set; }
-        public int time_interval_seconds { get; set; }
+        public int? time_interval_seconds { get; set; }
     }
 
     public class Axis
@@ -396,13 +396,13 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class BankingPartner1
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BankingPartner2
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Bar
@@ -410,32 +410,32 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string src { get; set; }
         public string height { get; set; }
         public string width { get; set; }
-        public int disabledm { get; set; }
-        public int hp { get; set; }
+        public int? disabledm { get; set; }
+        public int? hp { get; set; }
     }
 
     public class BelowHeader
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BelowHeaderMobile
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BelowHeadlinemob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BelowLbStoryHeadlineAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -444,8 +444,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class BelowStoryHeadlineAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -455,37 +455,37 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class BelowStoryListGridWithAd
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BelowTopNews
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BelowTopWidget
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BetweenFirstGrid
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BetweenMarketsAndExclusivesDT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BetweenMarketsAndExclusivesMob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BigFightWidget
@@ -525,7 +525,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class BridgeKeeper
     {
         public bool enabled { get; set; }
-        public int session_count { get; set; }
+        public int? session_count { get; set; }
     }
 
     public class Budget
@@ -564,7 +564,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("state-of-the-economy-slug")]
         public string stateoftheeconomyslug { get; set; }
-        public int state_of_economy_slide_count { get; set; }
+        public int? state_of_economy_slide_count { get; set; }
         public List<string> budget_reaction_slider_list { get; set; }
         public Clients clients { get; set; }
         public Feed feed { get; set; }
@@ -574,8 +574,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     {
         public string sponsorType { get; set; }
         public string url { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string altText { get; set; }
         public string href { get; set; }
         public bool enable { get; set; }
@@ -590,68 +590,68 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class BudgetStripAd1
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BudgetStripAd10
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BudgetStripAd2
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BudgetStripAd3
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BudgetStripAd4
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BudgetStripAd5
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BudgetStripAd6
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BudgetStripAd7
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BudgetStripAd8
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class BudgetStripAd9
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Business
     {
-        public int id { get; set; }
-        public int queryLimit { get; set; }
-        public int storyLimit { get; set; }
+        public string id { get; set; }
+        public int? queryLimit { get; set; }
+        public int? storyLimit { get; set; }
         public bool matchURLParam { get; set; }
         public string urlParam { get; set; }
         public string imageOptParam { get; set; }
@@ -694,14 +694,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public object entityslug { get; set; }
 
         [JsonProperty("publisher-id")]
-        public int publisherid { get; set; }
+        public int? publisherid { get; set; }
 
         [JsonProperty("menu-group-slug")]
         public string menugroupslug { get; set; }
 
         [JsonProperty("item-id")]
         public int? itemid { get; set; }
-        public int rank { get; set; }
+        public int? rank { get; set; }
         public string title { get; set; }
 
         [JsonProperty("item-type")]
@@ -712,10 +712,10 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("tag-slug")]
         public object tagslug { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("parent-id")]
-        public int parentid { get; set; }
+        public int? parentid { get; set; }
         public string url { get; set; }
 
         [JsonProperty("entity-name")]
@@ -728,7 +728,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string sectionname { get; set; }
 
         [JsonProperty("menu-group-id")]
-        public int menugroupid { get; set; }
+        public int? menugroupid { get; set; }
         public Data data { get; set; }
         public List<object> children { get; set; }
         public string completeUrl { get; set; }
@@ -758,10 +758,10 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string template { get; set; }
         public Rules rules { get; set; }
         public string summary { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("total-count")]
-        public int totalcount { get; set; }
+        public int? totalcount { get; set; }
 
         [JsonProperty("collection-date")]
         public object collectiondate { get; set; }
@@ -775,7 +775,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class Config
     {
         public Ads ads { get; set; }
-        public Integrations integrations { get; set; }
+        public integrations integrations { get; set; }
         public Publisher publisher { get; set; }
         public Features features { get; set; }
         public Subscriptions subscriptions { get; set; }
@@ -793,7 +793,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string env { get; set; }
 
         [JsonProperty("public-integrations")]
-        public PublicIntegrations publicintegrations { get; set; }
+        public Publicintegrations publicintegrations { get; set; }
 
         [JsonProperty("image-cdn-format")]
         public string imagecdnformat { get; set; }
@@ -801,7 +801,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class ContributorRole
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
     }
 
@@ -830,14 +830,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     {
         [JsonProperty("mime-type")]
         public string mimetype { get; set; }
-        public int width { get; set; }
+        public int? width { get; set; }
 
         [JsonProperty("file-size")]
-        public int filesize { get; set; }
+        public int? filesize { get; set; }
 
         [JsonProperty("file-name")]
         public string filename { get; set; }
-        public int height { get; set; }
+        public int? height { get; set; }
     }
 
     public class Data
@@ -855,8 +855,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class DavosLogo
     {
         public string image { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string href { get; set; }
         public string query { get; set; }
         public string altText { get; set; }
@@ -892,14 +892,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public object entityslug { get; set; }
 
         [JsonProperty("publisher-id")]
-        public int publisherid { get; set; }
+        public int? publisherid { get; set; }
 
         [JsonProperty("menu-group-slug")]
         public string menugroupslug { get; set; }
 
         [JsonProperty("item-id")]
-        public int itemid { get; set; }
-        public int rank { get; set; }
+        public int? itemid { get; set; }
+        public int? rank { get; set; }
         public string title { get; set; }
 
         [JsonProperty("item-type")]
@@ -910,7 +910,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("tag-slug")]
         public object tagslug { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("parent-id")]
         public object parentid { get; set; }
@@ -926,7 +926,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string sectionname { get; set; }
 
         [JsonProperty("menu-group-id")]
-        public int menugroupid { get; set; }
+        public int? menugroupid { get; set; }
         public Data data { get; set; }
         public List<object> children { get; set; }
         public string completeUrl { get; set; }
@@ -934,11 +934,11 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class DefaultImageMetadata
     {
-        public int height { get; set; }
-        public int width { get; set; }
+        public int? height { get; set; }
+        public int? width { get; set; }
 
         [JsonProperty("focus-point")]
-        public List<int> focuspoint { get; set; }
+        public List<int?> focuspoint { get; set; }
     }
 
     public class Desktop
@@ -971,8 +971,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string src { get; set; }
         public string height { get; set; }
         public string width { get; set; }
-        public int disabledm { get; set; }
-        public int hp { get; set; }
+        public int? disabledm { get; set; }
+        public int? hp { get; set; }
     }
 
     public class Election
@@ -1031,7 +1031,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class Exchange
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
     }
 
@@ -1042,8 +1042,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public bool state { get; set; }
         public string width { get; set; }
         public string height { get; set; }
-        public int disabledm { get; set; }
-        public int hp { get; set; }
+        public int? disabledm { get; set; }
+        public int? hp { get; set; }
     }
 
     public class ExtractedData
@@ -1085,8 +1085,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public Bookmark bookmark { get; set; }
         public LoyaltyProgram loyalty_program { get; set; }
         public StockWatchlistTab stock_watchlist_tab { get; set; }
-        public int top_authors_count { get; set; }
-        public int the_latest_story_limit { get; set; }
+        public int? top_authors_count { get; set; }
+        public int? the_latest_story_limit { get; set; }
         public Notifications notifications { get; set; }
         public MemberMenu member_menu { get; set; }
         public Budget budget { get; set; }
@@ -1102,7 +1102,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public List<NewsLetterList> newsLetterList { get; set; }
         public StateElections state_elections { get; set; }
         public Worldsummit worldsummit { get; set; }
-        public int liveCoverageEndExt { get; set; }
+        public int? liveCoverageEndExt { get; set; }
         public UsElection us_election { get; set; }
         public List<string> promo_key { get; set; }
         public bool enable_adpushup { get; set; }
@@ -1142,8 +1142,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class FlyingCarpetAdAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -1204,31 +1204,31 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class GrowLogoAd
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class GutterAds1LHS
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class GutterAds1RHS
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class GutterAds2LHS
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class GutterAds2RHS
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Header
@@ -1248,26 +1248,26 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string src { get; set; }
         public string height { get; set; }
         public string width { get; set; }
-        public int disabledm { get; set; }
-        public int hp { get; set; }
+        public int? disabledm { get; set; }
+        public int? hp { get; set; }
     }
 
     public class HeroImageMetadata
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
 
         [JsonProperty("mime-type")]
         public string mimetype { get; set; }
 
         [JsonProperty("file-size")]
-        public int filesize { get; set; }
+        public int? filesize { get; set; }
 
         [JsonProperty("file-name")]
         public string filename { get; set; }
 
         [JsonProperty("focus-point")]
-        public List<int> focuspoint { get; set; }
+        public List<int?> focuspoint { get; set; }
 
         [JsonProperty("original-url")]
         public string originalurl { get; set; }
@@ -1281,8 +1281,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class HomepageTheme
     {
         public string src { get; set; }
-        public int height { get; set; }
-        public int width { get; set; }
+        public int? height { get; set; }
+        public int? width { get; set; }
     }
 
     public class HomepageThemeLeftMb
@@ -1323,8 +1323,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string src { get; set; }
         public string height { get; set; }
         public string width { get; set; }
-        public int disabledm { get; set; }
-        public int hp { get; set; }
+        public int? disabledm { get; set; }
+        public int? hp { get; set; }
     }
 
     public class IndependenceDay
@@ -1344,8 +1344,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string src { get; set; }
         public string height { get; set; }
         public string width { get; set; }
-        public int disabledm { get; set; }
-        public int hp { get; set; }
+        public int? disabledm { get; set; }
+        public int? hp { get; set; }
     }
 
     public class IndicesPill
@@ -1360,7 +1360,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string handle { get; set; }
     }
 
-    public class Integrations
+    public class integrations
     {
         public Chartbeat chartbeat { get; set; }
         public SignupCampaign signup_campaign { get; set; }
@@ -1389,7 +1389,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public AiSummary aiSummary { get; set; }
     }
 
-    public class Intro
+    public class intro
     {
         public List<SlideText> slide_text { get; set; }
         public List<string> slide_images { get; set; }
@@ -1398,14 +1398,13 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class Item
     {
         public string slug { get; set; }
-
         [JsonProperty("associated-metadata")]
         public AssociatedMetadata associatedmetadata { get; set; }
         public string name { get; set; }
         public string type { get; set; }
         public string template { get; set; }
         public string summary { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("collection-date")]
         public object collectiondate { get; set; }
@@ -1437,7 +1436,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class Layout
     {
         [JsonProperty("stories-between-stacks")]
-        public int storiesbetweenstacks { get; set; }
+        public int? storiesbetweenstacks { get; set; }
         public List<Menu> menu { get; set; }
         public List<Stack> stacks { get; set; }
 
@@ -1495,49 +1494,49 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class LiveBlogAfterLastParaDT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class LiveBlogAfterLastParaMob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class LiveBlogAfterOneCardDT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class LiveBlogAfterOneCardsMobile
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class LiveBlogAfterThreeCardsDT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class LiveBlogAfterThreeCardsMobile
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class LiveBlogBelowHeroImageMob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class LiveBlogRightSidebarFilmstrip
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class LiveTv
@@ -1561,7 +1560,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class MainMenuList
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string title { get; set; }
         public string completeUrl { get; set; }
         public Data data { get; set; }
@@ -1590,14 +1589,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class MaxAlerts
     {
-        public int subscribed { get; set; }
-        public int non_subscribed { get; set; }
+        public int? subscribed { get; set; }
+        public int? non_subscribed { get; set; }
     }
 
     public class MaxStock
     {
-        public int subscribed { get; set; }
-        public int non_subscribed { get; set; }
+        public int? subscribed { get; set; }
+        public int? non_subscribed { get; set; }
     }
 
     public class MemberMenu
@@ -1620,14 +1619,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public object entityslug { get; set; }
 
         [JsonProperty("publisher-id")]
-        public int publisherid { get; set; }
+        public int? publisherid { get; set; }
 
         [JsonProperty("menu-group-slug")]
         public string menugroupslug { get; set; }
 
         [JsonProperty("item-id")]
         public int? itemid { get; set; }
-        public int rank { get; set; }
+        public int? rank { get; set; }
         public string title { get; set; }
 
         [JsonProperty("item-type")]
@@ -1638,7 +1637,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("tag-slug")]
         public object tagslug { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("parent-id")]
         public int? parentid { get; set; }
@@ -1654,7 +1653,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string sectionname { get; set; }
 
         [JsonProperty("menu-group-id")]
-        public int menugroupid { get; set; }
+        public int? menugroupid { get; set; }
         public Data data { get; set; }
         public List<Child> children { get; set; }
         public string completeUrl { get; set; }
@@ -1677,14 +1676,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("icon-code")]
         public string iconcode { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
 
         [JsonProperty("file-name")]
         public string filename { get; set; }
 
         [JsonProperty("file-size")]
-        public int filesize { get; set; }
+        public int? filesize { get; set; }
 
         [JsonProperty("mime-type")]
         public string mimetype { get; set; }
@@ -1708,7 +1707,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string ndtvplaylistid { get; set; }
 
         [JsonProperty("focus-point")]
-        public List<int> focuspoint { get; set; }
+        public List<int?> focuspoint { get; set; }
 
         [JsonProperty("text-to-speech")]
         public TextToSpeech texttospeech { get; set; }
@@ -1716,15 +1715,15 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class Metype
     {
-        public int account_id { get; set; }
+        public int? account_id { get; set; }
         public string jwtSecret { get; set; }
     }
 
     public class Mobile
     {
         public string image { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public bool enable { get; set; }
     }
 
@@ -1743,14 +1742,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public object entityslug { get; set; }
 
         [JsonProperty("publisher-id")]
-        public int publisherid { get; set; }
+        public int? publisherid { get; set; }
 
         [JsonProperty("menu-group-slug")]
         public string menugroupslug { get; set; }
 
         [JsonProperty("item-id")]
         public int? itemid { get; set; }
-        public int rank { get; set; }
+        public int? rank { get; set; }
         public string title { get; set; }
 
         [JsonProperty("item-type")]
@@ -1761,7 +1760,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("tag-slug")]
         public object tagslug { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("parent-id")]
         public object parentid { get; set; }
@@ -1777,7 +1776,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string sectionname { get; set; }
 
         [JsonProperty("menu-group-id")]
-        public int menugroupid { get; set; }
+        public int? menugroupid { get; set; }
         public Data data { get; set; }
         public List<Child> children { get; set; }
         public string completeUrl { get; set; }
@@ -1786,7 +1785,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class MobileSticky
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Moengage
@@ -1794,7 +1793,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public bool enabled { get; set; }
         public bool newsletter { get; set; }
         public string subscribeSegment { get; set; }
-        public int debug_logs { get; set; }
+        public int? debug_logs { get; set; }
         public PushNotifications pushNotifications { get; set; }
 
         [JsonProperty("app-id")]
@@ -1809,8 +1808,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class Msn
     {
-        public int queryLimit { get; set; }
-        public int storyLimit { get; set; }
+        public int? queryLimit { get; set; }
+        public int? storyLimit { get; set; }
         public bool enabled { get; set; }
         public string imageOptParam { get; set; }
     }
@@ -1847,7 +1846,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string url { get; set; }
         public string playlist_id { get; set; }
         public string @params { get; set; }
-        public int limit { get; set; }
+        public int? limit { get; set; }
 
         [JsonProperty("embed-player-url")]
         public string embedplayerurl { get; set; }
@@ -1856,7 +1855,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public List<Author> authors { get; set; }
         public string defaultSection { get; set; }
         public bool multipleSection { get; set; }
-        public int DMLastUploadedVideoID { get; set; }
+        public int? DMLastUploadedVideoID { get; set; }
     }
 
     public class NdtvVideoList
@@ -1888,10 +1887,10 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     {
         public bool enabled { get; set; }
         public string collection_slug { get; set; }
-        public int story_limit { get; set; }
-        public int sync_interval_time { get; set; }
-        public int max_count { get; set; }
-        public int default_count { get; set; }
+        public int? story_limit { get; set; }
+        public int? sync_interval_time { get; set; }
+        public int? max_count { get; set; }
+        public int? default_count { get; set; }
     }
 
     public class Notify
@@ -1918,7 +1917,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class Order
     {
-        public int story { get; set; }
+        public int? story { get; set; }
     }
 
     public class Paywall
@@ -1956,7 +1955,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string HOST_API { get; set; }
         public string API_KEY { get; set; }
         public string PARTNER_ID { get; set; }
-        public int PODCAST_ID { get; set; }
+        public int? PODCAST_ID { get; set; }
         public string episode_slug { get; set; }
         public string barcode { get; set; }
         public PodcastLogo podcast_logo { get; set; }
@@ -1968,14 +1967,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class PodcastLogo
     {
         public string src { get; set; }
-        public int height { get; set; }
-        public int width { get; set; }
+        public int? height { get; set; }
+        public int? width { get; set; }
     }
 
     public class PopUpAcrossAllSectionsAndPages
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class PreBudgetModuleLink
@@ -2005,13 +2004,13 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class PresentingSponsor1
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class PresentingSponsor2
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Preview
@@ -2032,7 +2031,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string nsecode { get; set; }
 
         [JsonProperty("stock-id")]
-        public int stockid { get; set; }
+        public int? stockid { get; set; }
 
         [JsonProperty("stock-exchange")]
         public StockExchange stockexchange { get; set; }
@@ -2079,7 +2078,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public Exchange exchange { get; set; }
     }
 
-    public class PublicIntegrations
+    public class Publicintegrations
     {
         public Facebook facebook { get; set; }
         public Linkedin linkedin { get; set; }
@@ -2133,13 +2132,13 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class PushDownAboveheader
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class PushDownArticlePage
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class PushNotifications
@@ -2174,61 +2173,61 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     {
         public string url { get; set; }
         public string @params { get; set; }
-        public int sectionId { get; set; }
+        public int? sectionId { get; set; }
     }
 
     public class ResearchReportSection
     {
-        public int sectionId { get; set; }
-        public int count { get; set; }
+        public int? sectionId { get; set; }
+        public int? count { get; set; }
     }
 
     public class ResRepAboveMostRead
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class ResRepBelowHeader
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class ResRepBelowMostRead
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class ResRepBtwStories1
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class ResRepBtwStories1Mob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class ResRepMrec2
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class RightSidebar
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class RightSidebarFilmstrip
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Robots
@@ -2240,11 +2239,11 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     {
         public string currentHostUrl { get; set; }
         public string primaryHostUrl { get; set; }
-        public int httpStatusCode { get; set; }
+        public int? httpStatusCode { get; set; }
         public string pageType { get; set; }
         public Data data { get; set; }
         public Config config { get; set; }
-        public int appVersion { get; set; }
+        public int? appVersion { get; set; }
         public string title { get; set; }
     }
 
@@ -2261,31 +2260,31 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class Schedule
     {
         public string name { get; set; }
-        public int start { get; set; }
-        public int end { get; set; }
+        public int? start { get; set; }
+        public int? end { get; set; }
     }
 
     public class SecondaryIndustry1
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
     }
 
     public class SecondaryIndustry2
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
     }
 
     public class SecondaryIndustry3
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
     }
 
     public class Section
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
 
         [JsonProperty("ancestor-ids")]
@@ -2296,7 +2295,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public int? collectionid { get; set; }
 
         [JsonProperty("tree-ids")]
-        public List<int> treeids { get; set; }
+        public List<int?> treeids { get; set; }
 
         [JsonProperty("parent-id")]
         public object parentid { get; set; }
@@ -2312,7 +2311,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("section-url")]
         public string sectionurl { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("parent-id")]
         public int? parentid { get; set; }
@@ -2337,7 +2336,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("quarterly-earnings")]
         public string quarterlyearnings { get; set; }
-        public int world { get; set; }
+        public int? world { get; set; }
     }
 
     public class SectionName
@@ -2363,55 +2362,55 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public bool enabled { get; set; }
         public string starts_at { get; set; }
         public string ends_at { get; set; }
-        public int free_trial_plan_id { get; set; }
+        public int? free_trial_plan_id { get; set; }
     }
 
     public class SlideshowAd1DT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SlideshowAd1Mob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SlideshowAd2DT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SlideshowAd2Mob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SlideshowAd3DT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SlideshowAd3Mob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SlideshowAd4DT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SlideshowAd4Mob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SlideText
@@ -2530,38 +2529,38 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public bool activateAssociate { get; set; }
         public bool activateBanking1 { get; set; }
         public string banking1url { get; set; }
-        public int banking1width { get; set; }
-        public int banking1height { get; set; }
+        public int? banking1width { get; set; }
+        public int? banking1height { get; set; }
         public string banking1altText { get; set; }
         public string banking1href { get; set; }
         public bool activateBanking2 { get; set; }
         public string banking2url { get; set; }
-        public int banking2width { get; set; }
-        public int banking2height { get; set; }
+        public int? banking2width { get; set; }
+        public int? banking2height { get; set; }
         public string banking2altText { get; set; }
         public string banking2href { get; set; }
         public bool activateBanking3 { get; set; }
         public string banking3url { get; set; }
-        public int banking3width { get; set; }
-        public int banking3height { get; set; }
+        public int? banking3width { get; set; }
+        public int? banking3height { get; set; }
         public string banking3altText { get; set; }
         public string banking3href { get; set; }
         public bool activateAssociate1 { get; set; }
         public string associate1url { get; set; }
-        public int associate1width { get; set; }
-        public int associate1height { get; set; }
+        public int? associate1width { get; set; }
+        public int? associate1height { get; set; }
         public string associate1altText { get; set; }
         public string associate1href { get; set; }
         public bool activateAssociate2 { get; set; }
         public string associate2url { get; set; }
-        public int associate2width { get; set; }
-        public int associate2height { get; set; }
+        public int? associate2width { get; set; }
+        public int? associate2height { get; set; }
         public string associate2altText { get; set; }
         public string associate2href { get; set; }
         public bool activateAssociate3 { get; set; }
         public string associate3url { get; set; }
-        public int associate3width { get; set; }
-        public int associate3height { get; set; }
+        public int? associate3width { get; set; }
+        public int? associate3height { get; set; }
         public string associate3altText { get; set; }
         public string associate3href { get; set; }
         public Wap1x11 Wap1x1_1 { get; set; }
@@ -2588,67 +2587,67 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class SpFwAboveEditorsPick
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class SpFwBelowHeader
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class SpFwBtwStories1
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SpFwMrec1
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class SpFwMrec2
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SpListingAboveMostRead
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class SpListingBelowHeader
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class SpListingBelowMostRead
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class SpListingBtwStories1
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class SpListingBtwStories1Mob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class SpListingMrec2
     {
         public string adUnit { get; set; }
-        public List<int> sizes { get; set; }
+        public List<int?> sizes { get; set; }
     }
 
     public class Sponsors
@@ -2662,8 +2661,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class SponsorsLogo
     {
         public string image { get; set; }
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string href { get; set; }
         public string query { get; set; }
         public string altText { get; set; }
@@ -2684,7 +2683,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("background-color")]
         public string backgroundcolor { get; set; }
-        public int rank { get; set; }
+        public int? rank { get; set; }
         public string type { get; set; }
 
         [JsonProperty("story-group")]
@@ -2695,7 +2694,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("max-stories")]
         public object maxstories { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("show-on-all-sections?")]
         public bool showonallsections { get; set; }
@@ -2717,14 +2716,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string src { get; set; }
         public string height { get; set; }
         public string width { get; set; }
-        public int disabledm { get; set; }
-        public int hp { get; set; }
+        public int? disabledm { get; set; }
+        public int? hp { get; set; }
     }
 
     public class StickyAdAMP
     {
-        public int width { get; set; }
-        public int height { get; set; }
+        public int? width { get; set; }
+        public int? height { get; set; }
         public string adUnit { get; set; }
         public string style_name { get; set; }
         public string deploy_environment { get; set; }
@@ -2738,26 +2737,26 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class StockExchange
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
     }
 
     public class StockIndustry
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
     }
 
     public class StocksAboveShareholding
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class StocksRightSidebar
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class StockUpdate
@@ -2811,7 +2810,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string heroimages3key { get; set; }
 
         [JsonProperty("author-id")]
-        public int authorid { get; set; }
+        public int? authorid { get; set; }
 
         [JsonProperty("first-published-at")]
         public object firstpublishedat { get; set; }
@@ -2840,24 +2839,24 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class StoryFooterDT
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class StoryFooterMob
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class StoryListGridWithAdMobile
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class StorySnapshots
     {
-        public int expiry_time { get; set; }
+        public int? expiry_time { get; set; }
     }
 
     public class StorySponsorLogo
@@ -2872,18 +2871,18 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string publisher_name { get; set; }
         public string product_id { get; set; }
         public string logo_url { get; set; }
-        public int logo_width { get; set; }
-        public int logo_height { get; set; }
+        public int? logo_width { get; set; }
+        public int? logo_height { get; set; }
         public List<string> author_org { get; set; }
     }
 
     public class Subscription
     {
         public bool enabled { get; set; }
-        public int default_group_id { get; set; }
-        public int default_plan_id { get; set; }
-        public List<int> active_plans_id { get; set; }
-        public List<int> churn_user_plans_id { get; set; }
+        public int? default_group_id { get; set; }
+        public int? default_plan_id { get; set; }
+        public List<int?> active_plans_id { get; set; }
+        public List<int?> churn_user_plans_id { get; set; }
         public bool confirmation_box { get; set; }
         public string title { get; set; }
         public string sub_title { get; set; }
@@ -2908,7 +2907,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class SubscriptionOffer
     {
-        public int defaultActivePlanIndex { get; set; }
+        public int? defaultActivePlanIndex { get; set; }
         public string hideFaq { get; set; }
         public List<string> offerParams { get; set; }
         public Images images { get; set; }
@@ -2935,7 +2934,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class Tag
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
 
         [JsonProperty("meta-description")]
@@ -3016,14 +3015,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public object entityslug { get; set; }
 
         [JsonProperty("publisher-id")]
-        public int publisherid { get; set; }
+        public int? publisherid { get; set; }
 
         [JsonProperty("menu-group-slug")]
         public string menugroupslug { get; set; }
 
         [JsonProperty("item-id")]
         public int? itemid { get; set; }
-        public int rank { get; set; }
+        public int? rank { get; set; }
         public string title { get; set; }
 
         [JsonProperty("item-type")]
@@ -3034,7 +3033,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("tag-slug")]
         public object tagslug { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("parent-id")]
         public object parentid { get; set; }
@@ -3050,7 +3049,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string sectionname { get; set; }
 
         [JsonProperty("menu-group-id")]
-        public int menugroupid { get; set; }
+        public int? menugroupid { get; set; }
         public Data data { get; set; }
         public List<object> children { get; set; }
         public string completeUrl { get; set; }
@@ -3089,8 +3088,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class Utm20007
     {
-        public int plan_id_trial_enabled { get; set; }
-        public int plan_id_without_trial_plan { get; set; }
+        public int? plan_id_trial_enabled { get; set; }
+        public int? plan_id_without_trial_plan { get; set; }
     }
 
     public class UtmParams
@@ -3102,7 +3101,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
     public class ViewLayout
     {
-        public int id { get; set; }
+        public string id { get; set; }
         public string name { get; set; }
         public string key { get; set; }
     }
@@ -3110,40 +3109,40 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
     public class Wap1x11
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Wap1x12
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Wap1x13
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Wap1x14
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Wap1x15
     {
         public string adUnit { get; set; }
-        public List<List<int>> sizes { get; set; }
+        public List<List<int?>> sizes { get; set; }
     }
 
     public class Watchlist
     {
-        public int max_stocks_allowed_for_non_subscriber { get; set; }
-        public int refresh_data_interval { get; set; }
+        public int? max_stocks_allowed_for_non_subscriber { get; set; }
+        public int? refresh_data_interval { get; set; }
         public Notify notify { get; set; }
         public ToastMessages toast_messages { get; set; }
-        public Intro intro { get; set; }
+        //public string intro { get; set; }
         public Tabs tabs { get; set; }
         public EmailCampaign email_campaign { get; set; }
         public string url { get; set; }
@@ -3169,14 +3168,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public object entityslug { get; set; }
 
         [JsonProperty("publisher-id")]
-        public int publisherid { get; set; }
+        public int? publisherid { get; set; }
 
         [JsonProperty("menu-group-slug")]
         public string menugroupslug { get; set; }
 
         [JsonProperty("item-id")]
         public int? itemid { get; set; }
-        public int rank { get; set; }
+        public int? rank { get; set; }
         public string title { get; set; }
 
         [JsonProperty("item-type")]
@@ -3187,7 +3186,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("tag-slug")]
         public object tagslug { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("parent-id")]
         public object parentid { get; set; }
@@ -3203,7 +3202,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string sectionname { get; set; }
 
         [JsonProperty("menu-group-id")]
-        public int menugroupid { get; set; }
+        public int? menugroupid { get; set; }
         public Data data { get; set; }
         public List<Child> children { get; set; }
         public string completeUrl { get; set; }
@@ -3225,14 +3224,14 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public object entityslug { get; set; }
 
         [JsonProperty("publisher-id")]
-        public int publisherid { get; set; }
+        public int? publisherid { get; set; }
 
         [JsonProperty("menu-group-slug")]
         public string menugroupslug { get; set; }
 
         [JsonProperty("item-id")]
         public int? itemid { get; set; }
-        public int rank { get; set; }
+        public int? rank { get; set; }
         public string title { get; set; }
 
         [JsonProperty("item-type")]
@@ -3243,7 +3242,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
         [JsonProperty("tag-slug")]
         public object tagslug { get; set; }
-        public int id { get; set; }
+        public string id { get; set; }
 
         [JsonProperty("parent-id")]
         public object parentid { get; set; }
@@ -3259,7 +3258,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string sectionname { get; set; }
 
         [JsonProperty("menu-group-id")]
-        public int menugroupid { get; set; }
+        public int? menugroupid { get; set; }
         public Data data { get; set; }
         public List<object> children { get; set; }
         public string completeUrl { get; set; }
@@ -3282,8 +3281,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
         public string host { get; set; }
 
         [JsonProperty("merchant-id")]
-        public int merchantid { get; set; }
+        public int? merchantid { get; set; }
         public string secret { get; set; }
     }
-
 }
