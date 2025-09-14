@@ -7,6 +7,9 @@ using System.Net.Http;
 using System.Text;
 using System.Threading.Tasks;
 using Newtonsoft.Json.Linq;
+using OpenQA.Selenium.DevTools.V134.Extensions;
+using ConsoleApp2.Common.Model;
+using Tweetinvi.Core.Events;
 
 namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 {
@@ -20,40 +23,68 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
                 var json = await httpClient.GetStringAsync(apiUrl);
                 var jObject = JObject.Parse(json);
 
-                // Example: Check if the expected path exists and is not null
+                // Example: Check if the expected path exists and is not null  
                 var widthToken = jObject.SelectToken("config.publisher.story-sponsor-logo.mobile.width");
                 if (widthToken == null || widthToken.Type == JTokenType.Null)
                 {
-                    // Handle missing or null value
-                    // e.g., log, throw, or set a default
+                    // Handle missing or null value  
+                    // e.g., log, throw, or set a default  
                 }
 
-                // Deserialize the JSON into a model object
+                // Deserialize the JSON into a model object  
                 var model = jObject.ToObject<NDTVProfitModel>();
-
-                // Access the story object
+                List<NewsArticle> articles = new List<NewsArticle>();
+                // Access the story object  
                 Story story = null;
-                string slug = null;
-
-                // The story object is typically found at model.config.features.story
+                Section section = null;
+                string slug = null, title = null,sector = null;
+                DateTimeOffset validDateTimeOffset = DateTime.Now;
+                // The story object is typically found at model.config.features.story  
                 if (model?.data?.collection?.items != null)
                 {
                     List<Item> slugs = model?.data?.collection?.items;
-                    foreach(Item item in slugs)
+                    foreach (Item item in slugs)
                     {
-                        slug = item.slug;
-                        if (!string.IsNullOrEmpty(slug))
+                        List<Item> nestedItems = item.items;
+                        foreach (Item nestedItem in nestedItems)
+                        {
+                            story = nestedItem.story;
+                            if (story != null)
+                            {
+                                slug = story.slug;
+                                title = story.headline;
+                                sector = story.sections[0].name;
+                                break; // Exit the loop once we find the first non-null story  
+                            }
+                        }
+                        if (!string.IsNullOrEmpty(slug) && !string.IsNullOrEmpty(sector))
                         {
                             string storyUrl = $"https://www.ndtvprofit.com/{slug}";
                             var resposne = await FetchStoryContentAsync(storyUrl);
-                            if(resposne != null)
-                                return resposne;
+                            if (resposne != null)
+                            {
+                                if (story.lastpublishedat is long timestamp && timestamp >= -62135596800 && timestamp <= 253402300799)
+                                {
+                                    validDateTimeOffset = DateTimeOffset.FromUnixTimeSeconds(timestamp);
+                                    // Proceed with the valid timestamp  
+                                }
+                                NewsArticle newsArticle = new NewsArticle
+                                {
+                                    Title = title,
+                                    Link = storyUrl,
+                                    Summary = resposne,
+                                    Content = resposne,
+                                    PublicationDate = validDateTimeOffset.DateTime,
+                                    InfoSource = "NDTVProfit"
+                                };
+                                articles.Add(newsArticle);
+                            }
                         }
                     }
                 }
 
-                // Construct the story URL (assuming NDTV uses /story/{slug})
-                
+                // Construct the story URL (assuming NDTV uses /story/{slug})  
+
             }
             return null;
         }
@@ -71,20 +102,20 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
                     var htmlDoc = new HtmlDocument();
                     htmlDoc.LoadHtml(html);
 
-                    // Find the first element with class "story-page container"
+                    // Find the first element with class "story-page container"  
                     var node = htmlDoc.DocumentNode
-                        .SelectSingleNode("//*[contains(@class, 'story-page container')]");
+                        .SelectSingleNode("//*[contains(@class, ' print-story-card')]");
 
                     if (node != null)
                     {
-                        // Return the inner HTML or text as needed
+                        // Return the inner HTML or text as needed  
                         return node.InnerHtml;
                     }
                 }
             }
-            catch(Exception ex)
+            catch (Exception ex)
             {
-                // Handle exceptions (e.g., log the error)
+                // Handle exceptions (e.g., log the error)  
                 Console.WriteLine($"Error fetching story content: {ex.Message}");
             }
             return null;
