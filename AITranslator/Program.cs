@@ -28,6 +28,7 @@ class Program
         getTrends(trendTitles, "Business.json");
         var articles = await ScrapeMoneyControlNews(hosturlUrl);
         articles.AddRange(liveMintArticles);
+        articles.AddRange(ndtvProfit);
         foreach (var article in articles)
         {
             article.Sector = GetSector.ClassifySector(article.Title);

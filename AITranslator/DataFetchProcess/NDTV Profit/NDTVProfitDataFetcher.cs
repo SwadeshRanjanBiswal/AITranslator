@@ -15,8 +15,9 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 {
     public class NDTVProfitDataFetcher
     {
-        public static async Task<string> NDTVProfit_FetchStoryUrlAsync()
+        public static async Task<List<NewsArticle>> NDTVProfit_FetchStoryUrlAsync()
         {
+            List<NewsArticle> articles = new List<NewsArticle>();
             string apiUrl = "https://www.ndtvprofit.com/route-data.json?path=%2F";
             using (var httpClient = new HttpClient())
             {
@@ -33,7 +34,6 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
 
                 // Deserialize the JSON into a model object  
                 var model = jObject.ToObject<NDTVProfitModel>();
-                List<NewsArticle> articles = new List<NewsArticle>();
                 // Access the story object  
                 Story story = null;
                 Section section = null;
@@ -63,7 +63,7 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
                             var resposne = await FetchStoryContentAsync(storyUrl);
                             if (resposne != null)
                             {
-                                if (story.lastpublishedat is long timestamp && timestamp >= -62135596800 && timestamp <= 253402300799)
+                                if (story != null && story.lastpublishedat != null && story.lastpublishedat is long timestamp && timestamp >= -62135596800 && timestamp <= 253402300799)
                                 {
                                     validDateTimeOffset = DateTimeOffset.FromUnixTimeSeconds(timestamp);
                                     // Proceed with the valid timestamp  
@@ -86,9 +86,8 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
                 // Construct the story URL (assuming NDTV uses /story/{slug})  
 
             }
-            return null;
+            return articles;
         }
-
         private static async Task<string> FetchStoryContentAsync(string storyUrl)
         {
             if (string.IsNullOrEmpty(storyUrl))
@@ -102,23 +101,25 @@ namespace ConsoleApp2.DataFetchProcess.NDTV_Profit
                     var htmlDoc = new HtmlDocument();
                     htmlDoc.LoadHtml(html);
 
-                    // Find the first element with class "story-page container"  
+                    // Find the first element with class "print-story-card"
                     var node = htmlDoc.DocumentNode
                         .SelectSingleNode("//*[contains(@class, ' print-story-card')]");
 
                     if (node != null)
                     {
-                        // Return the inner HTML or text as needed  
-                        return node.InnerHtml;
+                        // Get only the plain text content, stripping all HTML tags
+                        var plainText = node.InnerText;
+                        return plainText.Trim();
                     }
                 }
             }
             catch (Exception ex)
             {
-                // Handle exceptions (e.g., log the error)  
+                // Handle exceptions (e.g., log the error)
                 Console.WriteLine($"Error fetching story content: {ex.Message}");
             }
             return null;
         }
+
     }
 }
