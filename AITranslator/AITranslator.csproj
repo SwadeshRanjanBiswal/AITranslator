@@ -275,6 +275,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AddSubtitles.cs" />
+    <Compile Include="Article Analyzer\AnalysisResult.cs" />
+    <Compile Include="Article Analyzer\ArticleAnalyzer.cs" />
     <Compile Include="CaptionGenerator.cs" />
     <Compile Include="CaptureScreenshot.cs" />
     <Compile Include="Common\DatabaseCode.cs" />

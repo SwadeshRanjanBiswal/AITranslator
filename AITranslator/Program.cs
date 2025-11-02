@@ -12,6 +12,7 @@ using ConsoleApp2.Common.Model;
 using ConsoleApp2.Common;
 using System.Linq;
 using ConsoleApp2.DataFetchProcess.NDTV_Profit;
+using ConsoleApp2.Article_Analyzer;
 
 
 class Program
@@ -21,11 +22,11 @@ class Program
     {
         var ndtvProfit = await NDTVProfitDataFetcher.NDTVProfit_FetchStoryUrlAsync();
         var liveMintArticles = await LiveMintNewsFetcher.FetchNews();
-        await GoogleTrendsScraper.FetchTrendsColumnDataAsync("https://trends.google.com/trending?geo=IN&hours=48&category=10","LawGovernmentTrends.json");
-        await GoogleTrendsScraper.FetchTrendsColumnDataAsync("https://trends.google.com/trending?geo=IN&hours=48&category=3", "Business.json");
-        List<string> trendTitles = new List<string>();
-        getTrends(trendTitles, "LawGovernmentTrends.json");
-        getTrends(trendTitles, "Business.json");
+        //await GoogleTrendsScraper.FetchTrendsColumnDataAsync("https://trends.google.com/trending?geo=IN&hours=48&category=10","LawGovernmentTrends.json");
+        //await GoogleTrendsScraper.FetchTrendsColumnDataAsync("https://trends.google.com/trending?geo=IN&hours=48&category=3", "Business.json");
+        //List<string> trendTitles = new List<string>();
+        //getTrends(trendTitles, "LawGovernmentTrends.json");
+        //getTrends(trendTitles, "Business.json");
         var articles = await ScrapeMoneyControlNews(hosturlUrl);
         articles.AddRange(liveMintArticles);
         articles.AddRange(ndtvProfit);
@@ -34,7 +35,8 @@ class Program
             article.Sector = GetSector.ClassifySector(article.Title);
             article.Summary = await SummarizeText(article.Content);
             //article.Summary = article.Content;
-            article.Importance = await GoogleAITextGenerator.AnalyzeHashtagsWithGeminiAI(article.Summary,trendTitles);
+            //article.Importance = await GoogleAITextGenerator.AnalyzeHashtagsWithGeminiAI(article);
+            article.Importance = ArticleAnalyzer.Analyze(article).IsImportant.ToString();
         }
 
         DatabaseCode.InsertArticlesIntoDatabase(articles);

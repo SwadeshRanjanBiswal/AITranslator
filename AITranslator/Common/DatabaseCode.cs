@@ -12,7 +12,7 @@ namespace ConsoleApp2.Common
     {
         public static void InsertArticlesIntoDatabase(List<NewsArticle> articles)
         {
-            string connectionString = "Data Source=SWADESH-PC\\SQLEXPRESS;Initial Catalog=master;Integrated Security=True";
+            string connectionString = "Data Source=SWADESH-PC\\SQLEXPRESS;Initial Catalog=StockNews;Integrated Security=True";
             using (var connection = new SqlConnection(connectionString))
             {
                 connection.Open();
