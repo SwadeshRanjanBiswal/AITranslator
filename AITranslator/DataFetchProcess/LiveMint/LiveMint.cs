@@ -19,17 +19,13 @@ public class LiveMintNewsFetcher
         var articles = new List<NewsArticle>();
         try
         {
-            // 1. Fetch the initial JSON response from the Livemint news API.
             string jsonResponse = await _httpClient.GetStringAsync(newsApiUrl);
 
-            // Configure JSON deserialization options to handle case-insensitive property names
-            // if the API's casing doesn't exactly match the C# property names.
             var options = new JsonSerializerOptions
             {
-                PropertyNameCaseInsensitive = false // Important for matching JSON properties like 'webUrl' to 'WebUrl'
+                PropertyNameCaseInsensitive = false
             };
 
-            // Deserialize the JSON string into our C# object structure.
             LivemintResponse apiResponse = JsonSerializer.Deserialize<LivemintResponse>(jsonResponse, options);
 
             if (apiResponse?.content == null)
@@ -62,13 +58,19 @@ public class LiveMintNewsFetcher
                 var htmlDocument = new HtmlDocument();
                 htmlDocument.LoadHtml(htmlContent);
                 string content = string.Empty;
-                var newsNodes = htmlDocument.DocumentNode.SelectNodes("//div[contains(@class, 'midContentContainer')]");
-                foreach (var node in newsNodes)
+                var newsNodes = htmlDocument.DocumentNode.SelectNodes("//div[contains(@class, 'storyContent')]");
+                if (newsNodes != null)
                 {
-                    var contentNode = node.SelectNodes("//div[contains(@class, 'storyParagraph')]");
-                    foreach (var article in contentNode)
+                    foreach (var node in newsNodes)
                     {
-                        content += article.InnerText.Trim() + "\n";
+                        var contentNode = node.SelectNodes(".//div[contains(@class, 'storyParagraph')]");
+                        if (contentNode != null)
+                        {
+                            foreach (var article in contentNode)
+                            {
+                                content += article.InnerText.Trim() + "\n";
+                            }
+                        }
                     }
                 }
                 NewsArticle newsArticle = new NewsArticle
