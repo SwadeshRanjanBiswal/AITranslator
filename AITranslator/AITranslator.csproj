@@ -39,6 +39,10 @@
     <Reference Include="Autofac, Version=4.9.4.0, Culture=neutral, PublicKeyToken=17863af14b0044da, processorArchitecture=MSIL">
       <HintPath>..\packages\Autofac.4.9.4\lib\net45\Autofac.dll</HintPath>
     </Reference>
+    <Reference Include="Common.Library.AIVideos, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Common.Library.AIVideo\Common.Library.AIVideos\bin\Debug\Common.Library.AIVideos.dll</HintPath>
+    </Reference>
     <Reference Include="GenerativeAI, Version=2.5.9.0, Culture=neutral, PublicKeyToken=125a6b2231c8ea71, processorArchitecture=MSIL">
       <HintPath>..\packages\Google_GenerativeAI.2.5.9\lib\net462\GenerativeAI.dll</HintPath>
     </Reference>

@@ -15,7 +15,9 @@ namespace ConsoleApp2.Common.Model
         public string Summary { get; set; }
         public string Importance { get; set; }
         public string InfoSource { get; set; }
-
+        public float relevance_score { get; set; }
+        public string is_stock_market_relevant { get; set; }
+        
         public DateTime PublicationDate { get; set; }
     }
 }

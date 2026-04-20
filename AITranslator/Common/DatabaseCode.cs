@@ -19,10 +19,10 @@ namespace ConsoleApp2.Common
                 foreach (var article in articles)
                 {
                     var command = new SqlCommand(@"
-                    IF NOT EXISTS (SELECT 1 FROM NewsArticles WHERE Title = @Title AND Link = @Link)
-                    BEGIN
-                        INSERT INTO NewsArticles (Title, Link, Sector, Summary, PublicationDate, Importance, InfoSource) VALUES (@Title, @Link, @Sector, @Summary, @PublicationDate, @Importance, @InfoSource)
-                    END", connection);
+                        IF NOT EXISTS (SELECT 1 FROM NewsArticles WHERE Title = @Title AND Link = @Link)
+                        BEGIN
+                            INSERT INTO NewsArticles (Title, Link, Sector, Summary, PublicationDate, Importance, InfoSource, relevance_score, is_stock_market_relevant) VALUES (@Title, @Link, @Sector, @Summary, @PublicationDate, @Importance, @InfoSource, @relevance_score, @is_stock_market_relevant)
+                        END", connection);
 
                     command.Parameters.AddWithValue("@Title", PathSanitizer.SanitizeFilePath(article.Title));
                     command.Parameters.AddWithValue("@Link", article.Link);
@@ -31,6 +31,8 @@ namespace ConsoleApp2.Common
                     command.Parameters.AddWithValue("@PublicationDate", article.PublicationDate);
                     command.Parameters.AddWithValue("@Importance", article.Importance ?? "");
                     command.Parameters.AddWithValue("@InfoSource", article.InfoSource ?? "");
+                    command.Parameters.AddWithValue("@relevance_score", article.relevance_score != 0 ? article.relevance_score : (object)DBNull.Value);
+                    command.Parameters.AddWithValue("@is_stock_market_relevant", article.is_stock_market_relevant ?? "");
                     command.ExecuteNonQuery();
                 }
             }
