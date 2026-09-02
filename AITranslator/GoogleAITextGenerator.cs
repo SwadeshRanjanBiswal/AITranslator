@@ -16,8 +16,8 @@ namespace ConsoleApp2
     public static class GoogleAITextGenerator
     {
         //private static string _apiKey = "AIzaSyAcd5SHbUCPAnrHhWdzQhgRC7Ucr-DGu0A";
-        private static string _apiKey = "AIzaSyCudFJlBGLCtFc_lzvJIaLNmMFbG1Gq2a4";
-        private static readonly string _baseUrl = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"; // Or other model
+        private static string _apiKey = "AIzaSyAHd08Nmkzl58adJUL2yZzl2aa6Qkyv6Ds";
+        private static readonly string _baseUrl = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent"; // Or other model
 
         public static async Task<string> CreateContentWithGeminiAI(string prompt)
         {

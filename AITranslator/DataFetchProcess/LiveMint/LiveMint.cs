@@ -19,6 +19,13 @@ public class LiveMintNewsFetcher
         var articles = new List<NewsArticle>();
         try
         {
+            _httpClient.DefaultRequestHeaders.Add("User-Agent", "PostmanRuntime/7.43.0");
+            _httpClient.DefaultRequestHeaders.Add("Accept", "*/*");
+            //httpClient.DefaultRequestHeaders.Add("Accept-Encoding", "gzip, deflate, br");
+            _httpClient.DefaultRequestHeaders.Add("Connection", "keep-alive");
+            _httpClient.DefaultRequestHeaders.Add("Clear-Site-Data", "*");
+            _httpClient.DefaultRequestHeaders.Add("Keep-Alive", "timeout=5, max=200");
+            _httpClient.DefaultRequestHeaders.Add("Accept", " text/html, application/xhtml+xml, application/xml;q=0.9, image/webp, */*;q=0.8");
             string jsonResponse = await _httpClient.GetStringAsync(newsApiUrl);
 
             var options = new JsonSerializerOptions
